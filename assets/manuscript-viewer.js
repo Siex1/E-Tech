@@ -1,5 +1,5 @@
 (() => {
-  const totalPages = 350;
+  const totalPages = 378;
   const params = new URLSearchParams(location.search);
   document.querySelector('.back-link').href = params.get('from') === 'links'
     ? 'index.html#links' : 'index.html#home';
@@ -67,7 +67,7 @@
       sheet.setAttribute('aria-busy', 'false');
     };
     // Only nearby watermarked images load. The original PDF is never requested.
-    image.src = `assets/manuscript-pages/page-${String(record.number).padStart(3, '0')}.webp`;
+    image.src = `assets/manuscript-pages/page-${String(record.number).padStart(3, '0')}.svg?v=59ff5c490a6d`;
   }
   const observer = new IntersectionObserver(entries => {
     entries.forEach(entry => {
